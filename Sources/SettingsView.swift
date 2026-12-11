@@ -124,7 +124,7 @@ struct SettingsView: View {
                 }
 
                 Section(header: Text("Security & backup"),
-                        footer: Text("Your PIN (6 to 12 digits) locks the private gallery and encrypts the backup file. It cannot be recovered if you forget it. Auto backup adds every new private photo or video to the encrypted backup, and "Check backup after saving" reads each one back to make sure it is intact. Open the gallery and tap the lock icon to back up everything, restore, export or delete the backup. You can't remove the PIN while a backup exists.")) {
+                        footer: Text("Your PIN (6 to 12 digits) locks the private gallery and encrypts the backup file. It cannot be recovered if you forget it. Auto backup adds every new private photo or video to the encrypted backup, and \"Check backup after saving\" reads each one back to make sure it is intact. Open the gallery and tap the lock icon to back up everything, restore, export or delete the backup. You can't remove the PIN while a backup exists.")) {
                     if vault.hasPIN {
                         Toggle("Lock private gallery", isOn: $galleryLock)
                         Toggle("Unlock with Touch ID", isOn: $useTouchID)
